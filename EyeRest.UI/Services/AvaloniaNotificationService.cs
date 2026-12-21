@@ -106,7 +106,7 @@ namespace EyeRest.Services
                         displayEyeRestWarning.ApplyDisplayMode(warningConfig.EyeRest.DisplayMode);
                     myLease = myPopup.Lease;
                     _currentPopup = myPopup;
-                    myPopup.PositionOnScreen(PopupPlacement.TopRight);
+                    myPopup.PositionOnScreen(MapPlacement(warningConfig.EyeRest.PopupPosition));
 
                     // Deferred via Dispatcher.Post — see ShowBreakReminderInternalAsync
                     // for the full race-condition explanation.
