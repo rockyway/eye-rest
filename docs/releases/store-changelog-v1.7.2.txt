@@ -1,0 +1,4 @@
+What's new in 1.7.2
+
+Warning follows your popup position
+The "Eye Rest Starting Soon" warning now appears where you set the eye rest popup, instead of always in the top-right corner.
